@@ -1,0 +1,20 @@
+{
+  "name": "aethel_telemetry",
+  "package": "aethel-telemetry",
+  "version": "1.0.0",
+  "title": "مكتبة aethel_telemetry للغة APL",
+  "description": "مكتبة aethel للغة APL. كلمات عربية للغة APL تلف حزمة aethel.",
+  "entry": "aethel_telemetry_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aethel-telemetry"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aethel_telemetry"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aethel_telemetry"
+}
